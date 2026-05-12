@@ -1,0 +1,19 @@
+.r-and-j{
+    background-color: rgba(192, 192, 192, 0.514);
+    margin: 150px auto;
+    padding: 50px ;
+    width: 80vw;
+}
+
+.r-and-j h1{
+    text-align: center;
+    color: rgb(40, 40, 186);
+}
+
+.r-and-j h2,h3{
+    color: rgb(139, 139, 228);
+}
+
+.text{
+    font-style: italic;
+}
